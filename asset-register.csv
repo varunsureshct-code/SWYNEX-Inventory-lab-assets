@@ -1,0 +1,4 @@
+asset,owner,observed_services,event_count,high_severity_events,medium_severity_events,low_severity_events,observed_event_types,source
+LAB-01,Not supplied in source data,Consultation; Installation,8,3,3,2,access_denied; configuration_change; login,practice-data.csv
+LAB-02,Not supplied in source data,Consultation; Installation; Repair,10,4,0,6,access_denied; configuration_change; login,practice-data.csv
+LAB-03,Not supplied in source data,Installation; Repair,6,3,1,2,access_denied; configuration_change; login,practice-data.csv

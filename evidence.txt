@@ -1,0 +1,12 @@
+TASK 01 – EXECUTION EVIDENCE
+Input file: practice-data.csv
+Input rows: 24
+Input fields: 6 (event_id, asset, service, severity, event_type, decision)
+Distinct supplied assets: LAB-01, LAB-02, LAB-03
+Asset register rows: 3
+Owner field in source: absent
+Owner handling: marked "Not supplied in source data"
+Validation outcomes: T01=PASS, T02=PASS, T03=PASS
+Synthetic negative-test value: LAB-X1 (temporary copy only; not in asset register)
+Original input modified: No
+Network / production access: None
